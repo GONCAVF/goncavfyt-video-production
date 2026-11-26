@@ -1,0 +1,41 @@
+project_id: why-knuckle-cracking-pops
+language: en
+paths:
+  manifest: manifest/video.json
+  narration_text: narration/narration_en.txt
+  voice: narration/voice.mp3
+  voice_words: narration/voice_words.json
+  timing: narration/timing.json
+  captions_srt: narration/captions.srt
+  captions_ass: narration/captions.ass
+  frames_dir: fotos/approved
+  thumbs_dir: thumbnails
+  render_dir: render/project
+  final_mp4: render/final.mp4
+  state: logs/state.json
+  qa_report: render/qa_report.md
+video:
+  fps: 30
+  width: 1080
+  height: 1920
+  renderer: ffmpeg
+  vcodec: libx264
+  preset: medium
+  crf: 18
+  acodec: aac
+  abitrate: 192k
+captions:
+  font: Arial
+  font_size: 64
+  primary: "&H00FFFFFF"
+  outline_color: "&H00000000"
+  outline: 3
+  shadow: 0
+  margin_v: 340
+  max_chars_per_line: 30
+tts:
+  engine: external
+  provider: ElevenLabs
+  voice: Kai - Clean, Modern, Global
+  model: Eleven v4
+  commercial_license: unverified-noncommercial-authorized
