@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "channel_id": "UCFc7BGnTlZ5PLb03E87qdnw",
+  "updated_at": "2026-11-22T13:51:11.109003+00:00",
+  "playlists": {
+    "technology": {
+      "title": "Technology Explained",
+      "youtube_id": "PLFtVyF6L_1e4",
+      "evidence": [
+        "analytics/reports/2026-10-25-151232/studio-playlists-list-before.png",
+        "analytics/reports/2026-10-25-151232/studio-playlists-list-before.json",
+        "analytics/reports/2026-10-25-151232/studio-playlists-list-after-create.png",
+        "analytics/reports/2026-10-25-151232/studio-playlists-list-after-create.json",
+        "analytics/reports/2026-10-25-151232/studio-technology-membership.png",
+        "analytics/reports/2026-10-25-151232/studio-technology-membership.json",
+        "analytics/reports/2026-10-25-151232/public-technology-playlist.png",
+        "analytics/reports/2026-10-25-151232/public-technology-playlist.json"
+      ]
+    },
+    "everyday-science": {
+      "title": "Everyday Science & Fun Facts",
+      "youtube_id": "PLaddncJBPFQ8",
+      "evidence": [
+        "analytics/reports/2026-10-25-151232/studio-playlists-list-before.png",
+        "analytics/reports/2026-10-25-151232/studio-playlists-list-before.json",
+        "analytics/reports/2026-10-25-151232/studio-playlists-list-after-create.png",
+        "analytics/reports/2026-10-25-151232/studio-playlists-list-after-create.json",
+        "analytics/reports/2026-10-25-151232/studio-everyday-science-membership.png",
+        "analytics/reports/2026-10-25-151232/studio-everyday-science-membership.json",
+        "analytics/reports/2026-10-25-151232/public-everyday-playlist-page-incomplete.png",
+        "analytics/reports/2026-10-25-151232/public-everyday-playlist-page-incomplete.json"
+      ]
+    }
+  },
+  "videos": [
+    {
+      "key": "brain-freeze",
+      "title": "Why Ice Cream Gives You Brain Freeze",
+      "category": "everyday-science",
+      "workspace": "videos/why-ice-cream-gives-you-brain-freeze",
+      "checkpoint": "videos/why-ice-cream-gives-you-brain-freeze/logs/state.json",
+      "youtube_id": "5w2AF9_49Bo",
+      "youtube_status": "scheduled",
+      "status_observed_at": "2026-10-25T15:23:52.668685+00:00",
+      "evidence": [
+        "videos/why-ice-cream-gives-you-brain-freeze/logs/thumbnail-correction-20261025.json",
+        "videos/why-ice-cream-gives-you-brain-freeze/logs/evidence/brain-freeze-thumbnail-row-verified-20261025T145959Z.png",
+        "analytics/reports/2026-10-25-151232/studio-content-list-public-check.png",
+        "analytics/reports/2026-10-25-151232/studio-content-list-public-check.json"
+      ],
+      "analytics_reports": []
+    },
+    {
+      "key": "recorded-voice",
+      "title": "Why Your Voice Sounds Different in Recordings",
+      "category": "everyday-science",
+      "workspace": "videos/why-your-recorded-voice-sounds-strange",
+      "checkpoint": "videos/why-your-recorded-voice-sounds-strange/logs/state.json",
+      "youtube_id": "JY6-xmqu4e0",
+      "youtube_status": "scheduled",
+      "status_observed_at": "2026-10-25T15:23:52.668685+00:00",
+      "evidence": [
+        "videos/why-your-recorded-voice-sounds-strange/logs/youtube-draft-20261024.json",
+        "analytics/reports/2026-10-25-151232/studio-content-list-public-check.png",
+        "analytics/reports/2026-10-25-151232/studio-content-list-public-check.json"
+      ],
+      "analytics_reports": []
+    },
+    {
+      "key": "mars-blue-sunset",
+      "title": "Why Mars Has Blue Sunsets",
+      "category": "everyday-science",
+      "workspace": "videos/mars-blue-sunset",
+      "checkpoint": "videos/mars-blue-sunset/logs/state.json",
+      "youtube_id": "Q-704fzEpkA",
+      "youtube_status": "public",
+      "status_observed_at": "2026-10-25T15:23:52.668685+00:00",
+      "evidence": [
+        "videos/mars-blue-sunset/logs/youtube-draft-20261024-121131.json",
+        "analytics/reports/2026-10-25-151232/studio-content-list-public-check.png",
+        "analytics/reports/2026-10-25-151232/studio-content-list-public-check.json",
+        "analytics/reports/2026-10-25-151232/verified-public-video-identities.json"
+      ],
+      "analytics_reports": [
+        "analytics/reports/2026-10-25-151232/report.md"
+      ]
+    },
+    {
+      "key": "fingers-wrinkle",
+      "title": "Why Your Fingers Wrinkle in Water",
+      "category": "everyday-science",
+      "workspace": "videos/why-your-fingers-wrinkle-in-water",
+      "checkpoint": "videos/why-your-fingers-wrinkle-in-water/logs/state.json",
+      "youtube_id": null,
+      "youtube_status": "unknown",
+      "status_observed_at": null,
+      "evidence": [
+        "videos/why-your-fingers-wrinkle-in-water/logs/state.json"
+      ],
+      "analytics_reports": []
+    },
+    {
+      "key": "microwave-door",
+      "title": "Why Can You See Through a Microwave Door?",
+      "category": "technology",
+      "workspace": null,
+      "checkpoint": null,
+      "youtube_id": "-MMHApG2I70",
+      "youtube_status": "public",
+      "status_observed_at": "2026-10-25T15:23:52.668685+00:00",
+      "evidence": [
+        "manifest/MICROWAVE_MANIFEST.json",
+        "analytics/reports/2026-10-25-151232/studio-content-list-public-check.png",
+        "analytics/reports/2026-10-25-151232/studio-content-list-public-check.json",
+        "analytics/reports/2026-10-25-151232/verified-public-video-identities.json",
+        "analytics/reports/2026-10-25-151232/studio-technology-membership.png"
+      ],
+      "analytics_reports": [
+        "analytics/reports/2026-10-25-151232/report.md"
+      ]
+    },
+    {
+      "key": "doorway-glitch",
+      "title": "The Doorway Glitch That Deletes Your Thoughts",
+      "category": "everyday-science",
+      "workspace": null,
+      "checkpoint": null,
+      "youtube_id": "s24__GIp2jU",
+      "youtube_status": "public",
+      "status_observed_at": "2026-10-25T15:23:52.668685+00:00",
+      "evidence": [
+        "analytics/reports/2026-10-25-151232/studio-content-list-public-check.png",
+        "analytics/reports/2026-10-25-151232/studio-content-list-public-check.json",
+        "analytics/reports/2026-10-25-151232/verified-public-video-identities.json",
+        "analytics/reports/2026-10-25-151232/studio-everyday-science-membership.png"
+      ],
+      "analytics_reports": [
+        "analytics/reports/2026-10-25-151232/report.md"
+      ]
+    }
+  ],
+  "analytics_reports": [
+    "analytics/reports/2026-11-22-133751/report.md",
+    "analytics/reports/2026-11-22-133751/metrics.json"
+  ]
+}
