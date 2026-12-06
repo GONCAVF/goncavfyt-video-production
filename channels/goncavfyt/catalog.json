@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCFc7BGnTlZ5PLb03E87qdnw",
-  "updated_at": "2026-11-22T13:51:11.109003+00:00",
+  "updated_at": "2026-12-06T13:26:49.2778618+00:00",
   "playlists": {
     "technology": {
       "title": "Technology Explained",
@@ -139,6 +139,46 @@
       ]
     }
   ],
+  "known_topics": [
+    "Why Ice Cream Gives You Brain Freeze",
+    "Why Your Voice Sounds Different in Recordings",
+    "Why Mars Has Blue Sunsets",
+    "Why Your Fingers Wrinkle in Water",
+    "Why Can You See Through a Microwave Door?",
+    "The Doorway Glitch That Deletes Your Thoughts",
+    "Why Do You Yawn When You're Not Tired?",
+    "Why Do Goosebumps Give You Chills?",
+    "Why Does Spicy Food Burn?",
+    "Why Can't You Smell Your Own House?",
+    "Why Does Your Stomach Growl?",
+    "Why Do Hiccups Happen?",
+    "Why Do Your Ears Pop?",
+    "Why Do Your Ears Ring After Loud Music?",
+    "Why Do Legs Cramp at Night?",
+    "Why Do We Forget Our Dreams?",
+    "Why Do You Get Butterflies in Your Stomach?",
+    "Why Does Your Nose Run in the Cold?",
+    "Why Do You Get Sleepy After a Big Meal?",
+    "Why Does Time Slow Down When You're Scared?",
+    "Why Do You Get Pins and Needles?",
+    "Why Do You Blink So Much?",
+    "Why Do You Blush When You're Embarrassed?",
+    "Why Do You Get Motion Sickness?",
+    "Why Do You Feel Déjà Vu?",
+    "Why Is a Word on the Tip of Your Tongue?",
+    "Why Do Songs Get Stuck in Your Head?",
+    "Why Can't You Remember Being a Baby?",
+    "Why Do You Feel Groggy After Waking Up?",
+    "Why Do You Get Shocked by Static?",
+    "Why Are Rainbows Curved?",
+    "Why Does Ice Float?",
+    "Why Do Apples Turn Brown?",
+    "Why Do Leaves Change Colour?",
+    "Why Do Onions Make You Cry?",
+    "Why Can't You Tickle Yourself?",
+    "Why Do Knuckles Crack?"
+  ],
+  "topic_index_note": "Repeat-avoidance index only, combining historical catalog topics and the three dated week plans. It does not assert current YouTube visibility or release status; check the video's checkpoint and Studio evidence.",
   "analytics_reports": [
     "analytics/reports/2026-11-22-133751/report.md",
     "analytics/reports/2026-11-22-133751/metrics.json"
